@@ -13,7 +13,7 @@ entity SymPwmCounter is
 generic(
 CntWidth:integer:=16;					-- Разрядность счетчика по умолчанию
 CntTop:integer:=65535;					-- Вершина счета после сброса(по умолчанию)
-ChNumber:integer:=16						-- Число каналов сравнения
+ChNumber:integer:=4						-- Число каналов сравнения
 );
 port(
 res,clk: 		in std_logic;

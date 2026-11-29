@@ -4,13 +4,13 @@ Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
 
 
 Total REAL time to Xst completion: 0.00 secs
-Total CPU time to Xst completion: 0.20 secs
+Total CPU time to Xst completion: 0.45 secs
  
 --> Parameter xsthdpdir set to xst
 
 
 Total REAL time to Xst completion: 0.00 secs
-Total CPU time to Xst completion: 0.20 secs
+Total CPU time to Xst completion: 0.45 secs
  
 --> Reading design: SymPwmCounter.prj
 
@@ -124,7 +124,7 @@ Synthesizing Unit <SymPwmCounter>.
     Related source file is "D:\ARCHIVE\XilinxISE_14_7\SymPwmCounter\SymPwmCounter.vhd".
         CntWidth = 16
         CntTop = 65535
-        ChNumber = 16
+        ChNumber = 4
 WARNING:Xst:647 - Input <addr<1:0>> is never used. This port will be preserved and left unconnected if it belongs to a top-level block or it belongs to a sub-block and the hierarchy of this sub-block is preserved.
     Found 16-bit register for signal <s_top_active>.
     Found 16-bit register for signal <s_top_wr_reg>.
@@ -137,74 +137,38 @@ WARNING:Xst:647 - Input <addr<1:0>> is never used. This port will be preserved a
     Found 16-bit register for signal <s_cmpr_wr_regs<1>>.
     Found 16-bit register for signal <s_cmpr_wr_regs<2>>.
     Found 16-bit register for signal <s_cmpr_wr_regs<3>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<4>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<5>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<6>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<7>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<8>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<9>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<10>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<11>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<12>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<13>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<14>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<15>>.
     Found 16-bit register for signal <s_cmpr_active_regs<0>>.
     Found 16-bit register for signal <s_cmpr_active_regs<1>>.
     Found 16-bit register for signal <s_cmpr_active_regs<2>>.
     Found 16-bit register for signal <s_cmpr_active_regs<3>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<4>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<5>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<6>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<7>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<8>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<9>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<10>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<11>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<12>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<13>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<14>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<15>>.
-    Found 16-bit register for signal <s_pwm_out_h>.
-    Found 16-bit register for signal <s_pwm_out_l>.
     Found 16-bit register for signal <s_cnt>.
+    Found 4-bit register for signal <s_pwm_out_h>.
+    Found 4-bit register for signal <s_pwm_out_l>.
     Found 1-bit register for signal <dir>.
     Found 1-bit register for signal <s_strobe_bot>.
     Found 1-bit register for signal <s_strobe_top>.
     Found 1-bit register for signal <s_tick>.
     Found 1-bit register for signal <s_cnt_status<0>>.
-    Found 16-bit adder for signal <s_prescaler_cnt[15]_GND_6_o_add_115_OUT> created at line 190.
-    Found 16-bit adder for signal <s_cnt[15]_GND_6_o_add_125_OUT> created at line 218.
-    Found 16-bit subtractor for signal <GND_6_o_GND_6_o_sub_124_OUT<15:0>> created at line 213.
-    Found 16-bit subtractor for signal <GND_6_o_GND_6_o_sub_131_OUT<15:0>> created at line 225.
+    Found 16-bit adder for signal <s_prescaler_cnt[15]_GND_6_o_add_43_OUT> created at line 190.
+    Found 16-bit adder for signal <s_cnt[15]_GND_6_o_add_53_OUT> created at line 218.
+    Found 16-bit subtractor for signal <GND_6_o_GND_6_o_sub_52_OUT<15:0>> created at line 213.
+    Found 16-bit subtractor for signal <GND_6_o_GND_6_o_sub_59_OUT<15:0>> created at line 225.
     Found 6-bit comparator lessequal for signal <n0002> created at line 143
     Found 6-bit comparator greater for signal <addr[7]_GND_6_o_LessThan_3_o> created at line 143
-    Found 16-bit comparator equal for signal <s_prescaler_cnt[15]_s_psc_active[15]_equal_115_o> created at line 186
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_top_active[15]_LessThan_119_o> created at line 203
-    Found 16-bit comparator equal for signal <s_cnt[15]_s_top_active[15]_equal_121_o> created at line 207
-    Found 16-bit comparator greater for signal <GND_6_o_s_cnt[15]_LessThan_123_o> created at line 212
-    Found 16-bit comparator equal for signal <s_cnt[15]_GND_6_o_equal_132_o> created at line 225
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[0][15]_LessThan_135_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[1][15]_LessThan_136_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[2][15]_LessThan_137_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[3][15]_LessThan_138_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[4][15]_LessThan_139_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[5][15]_LessThan_140_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[6][15]_LessThan_141_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[7][15]_LessThan_142_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[8][15]_LessThan_143_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[9][15]_LessThan_144_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[10][15]_LessThan_145_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[11][15]_LessThan_146_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[12][15]_LessThan_147_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[13][15]_LessThan_148_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[14][15]_LessThan_149_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[15][15]_LessThan_150_o> created at line 240
+    Found 16-bit comparator equal for signal <s_prescaler_cnt[15]_s_psc_active[15]_equal_43_o> created at line 186
+    Found 16-bit comparator greater for signal <s_cnt[15]_s_top_active[15]_LessThan_47_o> created at line 203
+    Found 16-bit comparator equal for signal <s_cnt[15]_s_top_active[15]_equal_49_o> created at line 207
+    Found 16-bit comparator greater for signal <GND_6_o_s_cnt[15]_LessThan_51_o> created at line 212
+    Found 16-bit comparator equal for signal <s_cnt[15]_GND_6_o_equal_60_o> created at line 225
+    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[0][15]_LessThan_63_o> created at line 240
+    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[1][15]_LessThan_64_o> created at line 240
+    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[2][15]_LessThan_65_o> created at line 240
+    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[3][15]_LessThan_66_o> created at line 240
     Summary:
 	inferred   4 Adder/Subtractor(s).
-	inferred 741 D-type flip-flop(s).
-	inferred  23 Comparator(s).
-	inferred  40 Multiplexer(s).
+	inferred 333 D-type flip-flop(s).
+	inferred  11 Comparator(s).
+	inferred  16 Multiplexer(s).
 Unit <SymPwmCounter> synthesized.
 
 =========================================================================
@@ -214,17 +178,18 @@ Macro Statistics
 # Adders/Subtractors                                   : 4
  16-bit adder                                          : 2
  16-bit subtractor                                     : 2
-# Registers                                            : 47
+# Registers                                            : 23
  1-bit register                                        : 5
- 16-bit register                                       : 38
+ 16-bit register                                       : 12
  32-bit register                                       : 4
-# Comparators                                          : 23
+ 4-bit register                                        : 2
+# Comparators                                          : 11
  16-bit comparator equal                               : 3
- 16-bit comparator greater                             : 18
+ 16-bit comparator greater                             : 6
  6-bit comparator greater                              : 1
  6-bit comparator lessequal                            : 1
-# Multiplexers                                         : 40
- 1-bit 2-to-1 multiplexer                              : 35
+# Multiplexers                                         : 16
+ 1-bit 2-to-1 multiplexer                              : 11
  16-bit 2-to-1 multiplexer                             : 5
 
 =========================================================================
@@ -304,15 +269,15 @@ Macro Statistics
 # Adders/Subtractors                                   : 4
  16-bit adder                                          : 2
  16-bit subtractor                                     : 2
-# Registers                                            : 725
- Flip-Flops                                            : 725
-# Comparators                                          : 23
+# Registers                                            : 317
+ Flip-Flops                                            : 317
+# Comparators                                          : 11
  16-bit comparator equal                               : 3
- 16-bit comparator greater                             : 18
+ 16-bit comparator greater                             : 6
  6-bit comparator greater                              : 1
  6-bit comparator lessequal                            : 1
-# Multiplexers                                         : 40
- 1-bit 2-to-1 multiplexer                              : 35
+# Multiplexers                                         : 16
+ 1-bit 2-to-1 multiplexer                              : 11
  16-bit 2-to-1 multiplexer                             : 5
 
 =========================================================================
@@ -356,9 +321,7 @@ Optimizing unit <SymPwmCounter> ...
 
 Mapping all equations...
 Building and optimizing final netlist ...
-Found area constraint ratio of 100 (+ 5) on block SymPwmCounter, actual ratio is 13.
-FlipFlop s_cnt_0 has been replicated 1 time(s)
-FlipFlop s_cnt_1 has been replicated 1 time(s)
+Found area constraint ratio of 100 (+ 5) on block SymPwmCounter, actual ratio is 6.
 
 Final Macro Processing ...
 
@@ -366,8 +329,8 @@ Final Macro Processing ...
 Final Register Report
 
 Macro Statistics
-# Registers                                            : 696
- Flip-Flops                                            : 696
+# Registers                                            : 286
+ Flip-Flops                                            : 286
 
 =========================================================================
 
@@ -390,27 +353,27 @@ Top Level Output File Name         : SymPwmCounter.ngc
 
 Primitive and Black Box Usage:
 ------------------------------
-# BELS                             : 810
+# BELS                             : 481
 #      GND                         : 1
 #      INV                         : 33
 #      LUT1                        : 32
-#      LUT2                        : 39
-#      LUT3                        : 19
-#      LUT4                        : 307
-#      LUT5                        : 20
-#      LUT6                        : 78
-#      MUXCY                       : 216
+#      LUT2                        : 13
+#      LUT3                        : 23
+#      LUT4                        : 100
+#      LUT5                        : 21
+#      LUT6                        : 73
+#      MUXCY                       : 120
 #      VCC                         : 1
 #      XORCY                       : 64
-# FlipFlops/Latches                : 696
-#      FDC                         : 54
-#      FDCE                        : 610
+# FlipFlops/Latches                : 286
+#      FDC                         : 30
+#      FDCE                        : 224
 #      FDPE                        : 32
 # Clock Buffers                    : 1
 #      BUFGP                       : 1
-# IO Buffers                       : 122
+# IO Buffers                       : 98
 #      IBUF                        : 40
-#      OBUF                        : 82
+#      OBUF                        : 58
 
 Device utilization summary:
 ---------------------------
@@ -419,20 +382,20 @@ Selected Device : 6slx16ftg256-2
 
 
 Slice Logic Utilization: 
- Number of Slice Registers:             696  out of  18224     3%  
- Number of Slice LUTs:                  528  out of   9112     5%  
-    Number used as Logic:               528  out of   9112     5%  
+ Number of Slice Registers:             286  out of  18224     1%  
+ Number of Slice LUTs:                  295  out of   9112     3%  
+    Number used as Logic:               295  out of   9112     3%  
 
 Slice Logic Distribution: 
- Number of LUT Flip Flop pairs used:   1102
-   Number with an unused Flip Flop:     406  out of   1102    36%  
-   Number with an unused LUT:           574  out of   1102    52%  
-   Number of fully used LUT-FF pairs:   122  out of   1102    11%  
-   Number of unique control sets:        22
+ Number of LUT Flip Flop pairs used:    487
+   Number with an unused Flip Flop:     201  out of    487    41%  
+   Number with an unused LUT:           192  out of    487    39%  
+   Number of fully used LUT-FF pairs:    94  out of    487    19%  
+   Number of unique control sets:        10
 
 IO Utilization: 
- Number of IOs:                         125
- Number of bonded IOBs:                 123  out of    186    66%  
+ Number of IOs:                         101
+ Number of bonded IOBs:                  99  out of    186    53%  
 
 Specific Feature Utilization:
  Number of BUFG/BUFGCTRLs:                1  out of     16     6%  
@@ -458,7 +421,7 @@ Clock Information:
 -----------------------------------+------------------------+-------+
 Clock Signal                       | Clock buffer(FF name)  | Load  |
 -----------------------------------+------------------------+-------+
-clk                                | BUFGP                  | 696   |
+clk                                | BUFGP                  | 286   |
 -----------------------------------+------------------------+-------+
 
 Asynchronous Control Signals Information:
@@ -469,10 +432,10 @@ Timing Summary:
 ---------------
 Speed Grade: -2
 
-   Minimum period: 6.917ns (Maximum Frequency: 144.572MHz)
-   Minimum input arrival time before clock: 6.685ns
-   Maximum output required time after clock: 9.060ns
-   Maximum combinational path delay: 10.282ns
+   Minimum period: 6.455ns (Maximum Frequency: 154.919MHz)
+   Minimum input arrival time before clock: 6.398ns
+   Maximum output required time after clock: 8.817ns
+   Maximum combinational path delay: 10.142ns
 
 Timing Details:
 ---------------
@@ -480,78 +443,78 @@ All values displayed in nanoseconds (ns)
 
 =========================================================================
 Timing constraint: Default period analysis for Clock 'clk'
-  Clock period: 6.917ns (frequency: 144.572MHz)
-  Total number of paths / destination ports: 7795 / 666
+  Clock period: 6.455ns (frequency: 154.919MHz)
+  Total number of paths / destination ports: 5417 / 254
 -------------------------------------------------------------------------
-Delay:               6.917ns (Levels of Logic = 4)
-  Source:            s_cnt_10 (FF)
+Delay:               6.455ns (Levels of Logic = 4)
+  Source:            s_cnt_4 (FF)
   Destination:       s_cnt_0 (FF)
   Source Clock:      clk rising
   Destination Clock: clk rising
 
-  Data Path: s_cnt_10 to s_cnt_0
+  Data Path: s_cnt_4 to s_cnt_0
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     FDCE:C->Q            43   0.525   2.134  s_cnt_10 (s_cnt_10)
-     LUT6:I1->O            2   0.254   0.834  dir_GND_6_o_AND_42_o1 (dir_GND_6_o_AND_42_o1)
+     FDCE:C->Q            19   0.525   1.716  s_cnt_4 (s_cnt_4)
+     LUT6:I0->O            2   0.254   0.834  dir_GND_6_o_AND_42_o3 (dir_GND_6_o_AND_42_o3)
      LUT4:I2->O           16   0.250   1.182  dir_GND_6_o_AND_42_o4 (dir_GND_6_o_AND_42_o)
-     LUT6:I5->O            2   0.254   1.156  Mmux_s_cnt[15]_s_cnt[15]_mux_129_OUT18 (s_cnt[15]_s_cnt[15]_mux_129_OUT<0>)
-     LUT6:I1->O            1   0.254   0.000  s_cnt_0_dpot (s_cnt_0_dpot)
-     FDCE:D                    0.074          s_cnt_0
+     LUT6:I5->O            1   0.254   1.112  Mmux_s_cnt[15]_s_cnt[15]_mux_57_OUT161 (s_cnt[15]_s_cnt[15]_mux_57_OUT<9>)
+     LUT6:I1->O            1   0.254   0.000  s_cnt_9_dpot (s_cnt_9_dpot)
+     FDCE:D                    0.074          s_cnt_9
     ----------------------------------------
-    Total                      6.917ns (1.611ns logic, 5.306ns route)
-                                       (23.3% logic, 76.7% route)
+    Total                      6.455ns (1.611ns logic, 4.844ns route)
+                                       (25.0% logic, 75.0% route)
 
 =========================================================================
 Timing constraint: Default OFFSET IN BEFORE for Clock 'clk'
-  Total number of paths / destination ports: 3392 / 1369
+  Total number of paths / destination ports: 1446 / 575
 -------------------------------------------------------------------------
-Offset:              6.685ns (Levels of Logic = 3)
+Offset:              6.398ns (Levels of Logic = 3)
   Source:            addr<4> (PAD)
-  Destination:       s_pwmout_inv_reg_0 (FF)
+  Destination:       s_psc_wr_reg_0 (FF)
   Destination Clock: clk rising
 
-  Data Path: addr<4> to s_pwmout_inv_reg_0
+  Data Path: addr<4> to s_psc_wr_reg_0
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     IBUF:I->O            22   1.328   1.562  addr_4_IBUF (addr_4_IBUF)
-     LUT3:I0->O           17   0.235   1.485  _n0567_inv11 (_n0567_inv1)
-     LUT5:I1->O           32   0.254   1.519  _n0580_inv1 (_n0580_inv)
-     FDCE:CE                   0.302          s_pwmout_inv_reg_0
+     IBUF:I->O             5   1.328   1.069  addr_4_IBUF (addr_4_IBUF)
+     LUT3:I0->O           19   0.235   1.691  _n0291_inv11 (_n0291_inv1)
+     LUT5:I0->O           32   0.254   1.519  _n0295_inv1 (_n0295_inv)
+     FDCE:CE                   0.302          s_psc_wr_reg_0
     ----------------------------------------
-    Total                      6.685ns (2.119ns logic, 4.566ns route)
-                                       (31.7% logic, 68.3% route)
+    Total                      6.398ns (2.119ns logic, 4.279ns route)
+                                       (33.1% logic, 66.9% route)
 
 =========================================================================
 Timing constraint: Default OFFSET OUT AFTER for Clock 'clk'
-  Total number of paths / destination ports: 148 / 82
+  Total number of paths / destination ports: 124 / 58
 -------------------------------------------------------------------------
-Offset:              9.060ns (Levels of Logic = 5)
-  Source:            s_cnt_0 (FF)
+Offset:              8.817ns (Levels of Logic = 5)
+  Source:            s_ctrl1_reg_0 (FF)
   Destination:       rd_data<0> (PAD)
   Source Clock:      clk rising
 
-  Data Path: s_cnt_0 to rd_data<0>
+  Data Path: s_ctrl1_reg_0 to rd_data<0>
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     FDCE:C->Q            41   0.525   1.899  s_cnt_0 (s_cnt_0)
-     LUT6:I3->O            1   0.235   0.682  _n0928<31>1 (_n0928<31>)
-     LUT5:I4->O            1   0.254   0.682  _n0928<31>2 (_n0928<31>1)
-     LUT6:I5->O            1   0.254   0.682  _n0928<31>3 (_n0928<31>2)
-     LUT3:I2->O            1   0.254   0.681  _n0928<31>4 (rd_data_0_OBUF)
+     FDC:C->Q             39   0.525   1.637  s_ctrl1_reg_0 (s_ctrl1_reg_0)
+     LUT6:I5->O            1   0.254   0.682  _n0480<0>1 (_n0480<0>)
+     LUT5:I4->O            1   0.254   0.682  _n0480<0>2 (_n0480<0>1)
+     LUT6:I5->O            1   0.254   0.682  _n0480<0>3 (_n0480<0>2)
+     LUT3:I2->O            1   0.254   0.681  _n0480<0>4 (rd_data_0_OBUF)
      OBUF:I->O                 2.912          rd_data_0_OBUF (rd_data<0>)
     ----------------------------------------
-    Total                      9.060ns (4.434ns logic, 4.626ns route)
-                                       (48.9% logic, 51.1% route)
+    Total                      8.817ns (4.453ns logic, 4.364ns route)
+                                       (50.5% logic, 49.5% route)
 
 =========================================================================
 Timing constraint: Default path analysis
   Total number of paths / destination ports: 323 / 32
 -------------------------------------------------------------------------
-Delay:               10.282ns (Levels of Logic = 6)
+Delay:               10.142ns (Levels of Logic = 6)
   Source:            addr<2> (PAD)
   Destination:       rd_data<0> (PAD)
 
@@ -559,15 +522,15 @@ Delay:               10.282ns (Levels of Logic = 6)
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     IBUF:I->O            53   1.328   2.299  addr_2_IBUF (addr_2_IBUF)
-     LUT6:I0->O            1   0.254   0.682  _n0928<31>1 (_n0928<31>)
-     LUT5:I4->O            1   0.254   0.682  _n0928<31>2 (_n0928<31>1)
-     LUT6:I5->O            1   0.254   0.682  _n0928<31>3 (_n0928<31>2)
-     LUT3:I2->O            1   0.254   0.681  _n0928<31>4 (rd_data_0_OBUF)
+     IBUF:I->O            43   1.328   2.159  addr_2_IBUF (addr_2_IBUF)
+     LUT6:I0->O            1   0.254   0.682  _n0480<0>1 (_n0480<0>)
+     LUT5:I4->O            1   0.254   0.682  _n0480<0>2 (_n0480<0>1)
+     LUT6:I5->O            1   0.254   0.682  _n0480<0>3 (_n0480<0>2)
+     LUT3:I2->O            1   0.254   0.681  _n0480<0>4 (rd_data_0_OBUF)
      OBUF:I->O                 2.912          rd_data_0_OBUF (rd_data<0>)
     ----------------------------------------
-    Total                     10.282ns (5.256ns logic, 5.026ns route)
-                                       (51.1% logic, 48.9% route)
+    Total                     10.142ns (5.256ns logic, 4.886ns route)
+                                       (51.8% logic, 48.2% route)
 
 =========================================================================
 
@@ -579,18 +542,18 @@ Clock to Setup on destination clock clk
                | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
 Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
 ---------------+---------+---------+---------+---------+
-clk            |    6.917|         |         |         |
+clk            |    6.455|         |         |         |
 ---------------+---------+---------+---------+---------+
 
 =========================================================================
 
 
 Total REAL time to Xst completion: 13.00 secs
-Total CPU time to Xst completion: 13.11 secs
+Total CPU time to Xst completion: 12.92 secs
  
 --> 
 
-Total memory usage is 266700 kilobytes
+Total memory usage is 263500 kilobytes
 
 Number of errors   :    0 (   0 filtered)
 Number of warnings :   96 (   0 filtered)
