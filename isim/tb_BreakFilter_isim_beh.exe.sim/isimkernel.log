@@ -1,0 +1,28 @@
+Command line:
+   tb_BreakFilter_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  54632
+
+Sat Dec 26 10:45:35 2026
+
+
+ Elaboration Time: 1.01401 sec
+
+ Current Memory Usage: 680.112 Meg
+
+ Total Signals          : 36
+ Total Nets             : 36
+ Total Signal Drivers   : 22
+ Total Blocks           : 4
+ Total Primitive Blocks : 3
+ Total Processes        : 9
+ Total Traceable Variables  : 17
+ Total Scalar Nets and Variables : 523
+
+ Total Simulation Time: 1.63801 sec
+
+ Current Memory Usage: 680.112 Meg
+
+Sat Dec 26 10:56:28 2026
+

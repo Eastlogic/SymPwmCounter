@@ -1,0 +1,3 @@
+vhdl isim_temp "BreakFilter.vhd"
+vhdl isim_temp "SymPwmCounter.vhd"
+vhdl isim_temp "SymPwmCounter_tb.vhd"

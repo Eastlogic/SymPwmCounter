@@ -1,0 +1,16 @@
+[Inputs]
+clk
+res
+BreakIn
+brk_en
+brk_clr
+brk_safe_h
+brk_safe_l
+pwm_in_h
+pwm_in_l
+=flt_thresh[7:0]=
+[Outputs]
+brk_stat
+pwm_out_h
+pwm_out_l
+[BiDir]

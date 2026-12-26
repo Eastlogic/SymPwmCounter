@@ -1,1 +1,1 @@
--intstyle "ise" -incremental -lib "secureip" -o "D:/ARCHIVE/XilinxISE_14_7/SymPwmCounter/SymPwmCounter_tb_isim_beh.exe" -prj "D:/ARCHIVE/XilinxISE_14_7/SymPwmCounter/SymPwmCounter_tb_beh.prj" "work.SymPwmCounter_tb" 
+-intstyle "ise" -incremental -lib "secureip" -o "D:/ARCHIVE/XilinxISE_14_7/SymPwmCounter/tb_BreakFilter_simple_isim_beh.exe" -prj "D:/ARCHIVE/XilinxISE_14_7/SymPwmCounter/tb_BreakFilter_simple_beh.prj" "work.tb_BreakFilter_simple" 

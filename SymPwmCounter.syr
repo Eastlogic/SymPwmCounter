@@ -4,13 +4,13 @@ Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
 
 
 Total REAL time to Xst completion: 0.00 secs
-Total CPU time to Xst completion: 0.45 secs
+Total CPU time to Xst completion: 0.18 secs
  
 --> Parameter xsthdpdir set to xst
 
 
 Total REAL time to Xst completion: 0.00 secs
-Total CPU time to Xst completion: 0.45 secs
+Total CPU time to Xst completion: 0.18 secs
  
 --> Reading design: SymPwmCounter.prj
 
@@ -105,6 +105,12 @@ Slice Utilization Ratio Delta      : 5
 =========================================================================
 *                          HDL Parsing                                  *
 =========================================================================
+Parsing VHDL file "D:\ARCHIVE\XilinxISE_14_7\SymPwmCounter\Prescal.vhd" into library work
+Parsing entity <Prescal>.
+Parsing architecture <Behavioral> of entity <prescal>.
+Parsing VHDL file "D:\ARCHIVE\XilinxISE_14_7\SymPwmCounter\BreakFilter.vhd" into library work
+Parsing entity <BreakFilter>.
+Parsing architecture <RTL> of entity <breakfilter>.
 Parsing VHDL file "D:\ARCHIVE\XilinxISE_14_7\SymPwmCounter\SymPwmCounter.vhd" into library work
 Parsing entity <SymPwmCounter>.
 Parsing architecture <SymPwmCounter_arch> of entity <sympwmcounter>.
@@ -114,7 +120,10 @@ Parsing architecture <SymPwmCounter_arch> of entity <sympwmcounter>.
 =========================================================================
 
 Elaborating entity <SymPwmCounter> (architecture <SymPwmCounter_arch>) with generics from library <work>.
-WARNING:HDLCompiler:92 - "D:\ARCHIVE\XilinxISE_14_7\SymPwmCounter\SymPwmCounter.vhd" Line 273: s_psc_wr_reg should be on the sensitivity list of the process
+
+Elaborating entity <Prescal> (architecture <Behavioral>) with generics from library <work>.
+
+Elaborating entity <BreakFilter> (architecture <RTL>) with generics from library <work>.
 
 =========================================================================
 *                           HDL Synthesis                               *
@@ -122,75 +131,139 @@ WARNING:HDLCompiler:92 - "D:\ARCHIVE\XilinxISE_14_7\SymPwmCounter\SymPwmCounter.
 
 Synthesizing Unit <SymPwmCounter>.
     Related source file is "D:\ARCHIVE\XilinxISE_14_7\SymPwmCounter\SymPwmCounter.vhd".
-        CntWidth = 16
-        CntTop = 65535
-        ChNumber = 4
+        CntWidth = 12
+        CntTop = 4095
+        ChNumber = 1
+        BreakFltWidth = 8
+        BreakDiv = 64
 WARNING:Xst:647 - Input <addr<1:0>> is never used. This port will be preserved and left unconnected if it belongs to a top-level block or it belongs to a sub-block and the hierarchy of this sub-block is preserved.
-    Found 16-bit register for signal <s_top_active>.
-    Found 16-bit register for signal <s_top_wr_reg>.
+    Found 12-bit register for signal <s_top_active>.
+    Found 12-bit register for signal <s_top_wr_reg>.
     Found 32-bit register for signal <s_psc_wr_reg>.
     Found 32-bit register for signal <s_psc_active>.
     Found 32-bit register for signal <s_ctrl1_reg>.
     Found 32-bit register for signal <s_pwmout_inv_reg>.
+    Found 32-bit register for signal <s_brk_safe_reg>.
     Found 16-bit register for signal <s_prescaler_cnt>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<0>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<1>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<2>>.
-    Found 16-bit register for signal <s_cmpr_wr_regs<3>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<0>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<1>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<2>>.
-    Found 16-bit register for signal <s_cmpr_active_regs<3>>.
-    Found 16-bit register for signal <s_cnt>.
-    Found 4-bit register for signal <s_pwm_out_h>.
-    Found 4-bit register for signal <s_pwm_out_l>.
+    Found 16-bit register for signal <s_brk_en_reg>.
+    Found 12-bit register for signal <s_cmpr_wr_regs<0>>.
+    Found 12-bit register for signal <s_cmpr_active_regs<0>>.
+    Found 12-bit register for signal <s_cnt>.
+    Found 8-bit register for signal <s_brk_thrs_regs<0>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<1>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<2>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<3>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<4>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<5>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<6>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<7>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<8>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<9>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<10>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<11>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<12>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<13>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<14>>.
+    Found 8-bit register for signal <s_brk_thrs_regs<15>>.
     Found 1-bit register for signal <dir>.
     Found 1-bit register for signal <s_strobe_bot>.
     Found 1-bit register for signal <s_strobe_top>.
     Found 1-bit register for signal <s_tick>.
     Found 1-bit register for signal <s_cnt_status<0>>.
-    Found 16-bit adder for signal <s_prescaler_cnt[15]_GND_6_o_add_43_OUT> created at line 190.
-    Found 16-bit adder for signal <s_cnt[15]_GND_6_o_add_53_OUT> created at line 218.
-    Found 16-bit subtractor for signal <GND_6_o_GND_6_o_sub_52_OUT<15:0>> created at line 213.
-    Found 16-bit subtractor for signal <GND_6_o_GND_6_o_sub_59_OUT<15:0>> created at line 225.
-    Found 6-bit comparator lessequal for signal <n0002> created at line 143
-    Found 6-bit comparator greater for signal <addr[7]_GND_6_o_LessThan_3_o> created at line 143
-    Found 16-bit comparator equal for signal <s_prescaler_cnt[15]_s_psc_active[15]_equal_43_o> created at line 186
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_top_active[15]_LessThan_47_o> created at line 203
-    Found 16-bit comparator equal for signal <s_cnt[15]_s_top_active[15]_equal_49_o> created at line 207
-    Found 16-bit comparator greater for signal <GND_6_o_s_cnt[15]_LessThan_51_o> created at line 212
-    Found 16-bit comparator equal for signal <s_cnt[15]_GND_6_o_equal_60_o> created at line 225
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[0][15]_LessThan_63_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[1][15]_LessThan_64_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[2][15]_LessThan_65_o> created at line 240
-    Found 16-bit comparator greater for signal <s_cnt[15]_s_cmpr_active_regs[3][15]_LessThan_66_o> created at line 240
+    Found 1-bit register for signal <s_pwm_raw_h>.
+    Found 1-bit register for signal <s_pwm_raw_l>.
+    Found 1-bit register for signal <s_brk_clr_pulse>.
+    Found 7-bit subtractor for signal <n0352> created at line 222.
+    Found 7-bit subtractor for signal <GND_4_o_GND_4_o_sub_180_OUT> created at line 343.
+    Found 16-bit adder for signal <s_prescaler_cnt[15]_GND_4_o_add_131_OUT> created at line 1241.
+    Found 12-bit adder for signal <s_cnt[11]_GND_4_o_add_141_OUT> created at line 1241.
+    Found 9-bit adder for signal <n0420> created at line 345.
+    Found 9-bit adder for signal <n0422> created at line 346.
+    Found 9-bit adder for signal <n0424> created at line 347.
+    Found 12-bit subtractor for signal <GND_4_o_GND_4_o_sub_140_OUT<11:0>> created at line 1308.
+    Found 12-bit subtractor for signal <GND_4_o_GND_4_o_sub_147_OUT<11:0>> created at line 1308.
+    Found 8-bit 16-to-1 multiplexer for signal <GND_4_o_s_brk_thrs_regs[15][7]_wide_mux_181_OUT> created at line 344.
+    Found 8-bit 16-to-1 multiplexer for signal <GND_4_o_s_brk_thrs_regs[15][7]_wide_mux_183_OUT> created at line 345.
+    Found 8-bit 16-to-1 multiplexer for signal <GND_4_o_s_brk_thrs_regs[15][7]_wide_mux_185_OUT> created at line 346.
+    Found 8-bit 16-to-1 multiplexer for signal <GND_4_o_s_brk_thrs_regs[15][7]_wide_mux_187_OUT> created at line 347.
+    Found 6-bit comparator lessequal for signal <n0071> created at line 221
+    Found 6-bit comparator greater for signal <addr[7]_GND_4_o_LessThan_76_o> created at line 221
+    Found 16-bit comparator equal for signal <s_prescaler_cnt[15]_s_psc_active[15]_equal_131_o> created at line 243
+    Found 12-bit comparator greater for signal <s_cnt[11]_s_top_active[11]_LessThan_135_o> created at line 255
+    Found 12-bit comparator equal for signal <s_cnt[11]_s_top_active[11]_equal_137_o> created at line 257
+    Found 12-bit comparator greater for signal <GND_4_o_s_cnt[11]_LessThan_139_o> created at line 260
+    Found 12-bit comparator equal for signal <s_cnt[11]_GND_4_o_equal_148_o> created at line 269
+    Found 12-bit comparator greater for signal <s_cnt[11]_s_cmpr_active_regs[0][11]_LessThan_151_o> created at line 279
     Summary:
-	inferred   4 Adder/Subtractor(s).
-	inferred 333 D-type flip-flop(s).
-	inferred  11 Comparator(s).
-	inferred  16 Multiplexer(s).
+	inferred   9 Adder/Subtractor(s).
+	inferred 388 D-type flip-flop(s).
+	inferred   8 Comparator(s).
+	inferred  74 Multiplexer(s).
 Unit <SymPwmCounter> synthesized.
+
+Synthesizing Unit <Prescal>.
+    Related source file is "D:\ARCHIVE\XilinxISE_14_7\SymPwmCounter\Prescal.vhd".
+        DIVIDER = 64
+    Found 10-bit register for signal <s_PscCnt>.
+    Found 1-bit register for signal <s_tick>.
+    Found 10-bit adder for signal <s_PscCnt[9]_GND_5_o_add_1_OUT> created at line 1241.
+    Summary:
+	inferred   1 Adder/Subtractor(s).
+	inferred  11 D-type flip-flop(s).
+	inferred   1 Multiplexer(s).
+Unit <Prescal> synthesized.
+
+Synthesizing Unit <BreakFilter>.
+    Related source file is "D:\ARCHIVE\XilinxISE_14_7\SymPwmCounter\BreakFilter.vhd".
+        FltWidth = 8
+    Found 8-bit register for signal <s_flt_cnt>.
+    Found 1-bit register for signal <s_sync_2>.
+    Found 1-bit register for signal <s_flt_trip>.
+    Found 1-bit register for signal <s_latch>.
+    Found 1-bit register for signal <s_sync_1>.
+    Found 8-bit adder for signal <s_flt_cnt[7]_GND_37_o_add_2_OUT> created at line 1241.
+    Found 8-bit comparator lessequal for signal <n0003> created at line 57
+    Summary:
+	inferred   1 Adder/Subtractor(s).
+	inferred  12 D-type flip-flop(s).
+	inferred   1 Comparator(s).
+	inferred   4 Multiplexer(s).
+Unit <BreakFilter> synthesized.
 
 =========================================================================
 HDL Synthesis Report
 
 Macro Statistics
-# Adders/Subtractors                                   : 4
- 16-bit adder                                          : 2
- 16-bit subtractor                                     : 2
-# Registers                                            : 23
- 1-bit register                                        : 5
- 16-bit register                                       : 12
- 32-bit register                                       : 4
- 4-bit register                                        : 2
-# Comparators                                          : 11
- 16-bit comparator equal                               : 3
- 16-bit comparator greater                             : 6
+# Adders/Subtractors                                   : 11
+ 10-bit adder                                          : 1
+ 12-bit adder                                          : 1
+ 12-bit subtractor                                     : 2
+ 16-bit adder                                          : 1
+ 7-bit subtractor                                      : 2
+ 8-bit adder                                           : 1
+ 9-bit adder                                           : 3
+# Registers                                            : 43
+ 1-bit register                                        : 13
+ 10-bit register                                       : 1
+ 12-bit register                                       : 5
+ 16-bit register                                       : 2
+ 32-bit register                                       : 5
+ 8-bit register                                        : 17
+# Comparators                                          : 9
+ 12-bit comparator equal                               : 2
+ 12-bit comparator greater                             : 3
+ 16-bit comparator equal                               : 1
  6-bit comparator greater                              : 1
  6-bit comparator lessequal                            : 1
-# Multiplexers                                         : 16
- 1-bit 2-to-1 multiplexer                              : 11
- 16-bit 2-to-1 multiplexer                             : 5
+ 8-bit comparator lessequal                            : 1
+# Multiplexers                                         : 79
+ 1-bit 2-to-1 multiplexer                              : 10
+ 10-bit 2-to-1 multiplexer                             : 1
+ 12-bit 2-to-1 multiplexer                             : 3
+ 16-bit 2-to-1 multiplexer                             : 2
+ 32-bit 2-to-1 multiplexer                             : 10
+ 8-bit 16-to-1 multiplexer                             : 4
+ 8-bit 2-to-1 multiplexer                              : 49
 
 =========================================================================
 
@@ -245,6 +318,14 @@ WARNING:Xst:2677 - Node <s_psc_active_28> of sequential type is unconnected in b
 WARNING:Xst:2677 - Node <s_psc_active_29> of sequential type is unconnected in block <SymPwmCounter>.
 WARNING:Xst:2677 - Node <s_psc_active_30> of sequential type is unconnected in block <SymPwmCounter>.
 WARNING:Xst:2677 - Node <s_psc_active_31> of sequential type is unconnected in block <SymPwmCounter>.
+
+Synthesizing (advanced) Unit <BreakFilter>.
+The following registers are absorbed into counter <s_flt_cnt>: 1 register on signal <s_flt_cnt>.
+Unit <BreakFilter> synthesized (advanced).
+
+Synthesizing (advanced) Unit <Prescal>.
+The following registers are absorbed into counter <s_PscCnt>: 1 register on signal <s_PscCnt>.
+Unit <Prescal> synthesized (advanced).
 WARNING:Xst:2677 - Node <s_psc_active_16> of sequential type is unconnected in block <SymPwmCounter>.
 WARNING:Xst:2677 - Node <s_psc_active_17> of sequential type is unconnected in block <SymPwmCounter>.
 WARNING:Xst:2677 - Node <s_psc_active_18> of sequential type is unconnected in block <SymPwmCounter>.
@@ -266,19 +347,32 @@ WARNING:Xst:2677 - Node <s_psc_active_31> of sequential type is unconnected in b
 Advanced HDL Synthesis Report
 
 Macro Statistics
-# Adders/Subtractors                                   : 4
- 16-bit adder                                          : 2
- 16-bit subtractor                                     : 2
-# Registers                                            : 317
- Flip-Flops                                            : 317
-# Comparators                                          : 11
- 16-bit comparator equal                               : 3
- 16-bit comparator greater                             : 6
+# Adders/Subtractors                                   : 9
+ 1-bit subtractor                                      : 1
+ 12-bit adder                                          : 1
+ 12-bit subtractor                                     : 2
+ 16-bit adder                                          : 1
+ 2-bit subtractor                                      : 1
+ 4-bit adder                                           : 3
+# Counters                                             : 2
+ 10-bit up counter                                     : 1
+ 8-bit up counter                                      : 1
+# Registers                                            : 377
+ Flip-Flops                                            : 377
+# Comparators                                          : 9
+ 12-bit comparator equal                               : 2
+ 12-bit comparator greater                             : 3
+ 16-bit comparator equal                               : 1
  6-bit comparator greater                              : 1
  6-bit comparator lessequal                            : 1
-# Multiplexers                                         : 16
- 1-bit 2-to-1 multiplexer                              : 11
- 16-bit 2-to-1 multiplexer                             : 5
+ 8-bit comparator lessequal                            : 1
+# Multiplexers                                         : 139
+ 1-bit 2-to-1 multiplexer                              : 74
+ 12-bit 2-to-1 multiplexer                             : 3
+ 16-bit 2-to-1 multiplexer                             : 2
+ 32-bit 2-to-1 multiplexer                             : 8
+ 8-bit 16-to-1 multiplexer                             : 4
+ 8-bit 2-to-1 multiplexer                              : 48
 
 =========================================================================
 
@@ -319,6 +413,12 @@ WARNING:Xst:1896 - Due to other FF/Latch trimming, FF/Latch <s_ctrl1_reg_1> has 
 
 Optimizing unit <SymPwmCounter> ...
 
+Optimizing unit <BreakFilter> ...
+WARNING:Xst:1293 - FF/Latch <gen_brk_prescal_inst.u_brk_prescal/s_PscCnt_6> has a constant value of 0 in block <SymPwmCounter>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1896 - Due to other FF/Latch trimming, FF/Latch <gen_brk_prescal_inst.u_brk_prescal/s_PscCnt_7> has a constant value of 0 in block <SymPwmCounter>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1896 - Due to other FF/Latch trimming, FF/Latch <gen_brk_prescal_inst.u_brk_prescal/s_PscCnt_8> has a constant value of 0 in block <SymPwmCounter>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1896 - Due to other FF/Latch trimming, FF/Latch <gen_brk_prescal_inst.u_brk_prescal/s_PscCnt_9> has a constant value of 0 in block <SymPwmCounter>. This FF/Latch will be trimmed during the optimization process.
+
 Mapping all equations...
 Building and optimizing final netlist ...
 Found area constraint ratio of 100 (+ 5) on block SymPwmCounter, actual ratio is 6.
@@ -329,8 +429,8 @@ Final Macro Processing ...
 Final Register Report
 
 Macro Statistics
-# Registers                                            : 286
- Flip-Flops                                            : 286
+# Registers                                            : 360
+ Flip-Flops                                            : 360
 
 =========================================================================
 
@@ -353,27 +453,27 @@ Top Level Output File Name         : SymPwmCounter.ngc
 
 Primitive and Black Box Usage:
 ------------------------------
-# BELS                             : 481
+# BELS                             : 578
 #      GND                         : 1
-#      INV                         : 33
-#      LUT1                        : 32
-#      LUT2                        : 13
-#      LUT3                        : 23
-#      LUT4                        : 100
-#      LUT5                        : 21
-#      LUT6                        : 73
-#      MUXCY                       : 120
+#      INV                         : 25
+#      LUT1                        : 28
+#      LUT2                        : 23
+#      LUT3                        : 19
+#      LUT4                        : 159
+#      LUT5                        : 44
+#      LUT6                        : 131
+#      MUXCY                       : 81
 #      VCC                         : 1
-#      XORCY                       : 64
-# FlipFlops/Latches                : 286
-#      FDC                         : 30
-#      FDCE                        : 224
-#      FDPE                        : 32
+#      XORCY                       : 66
+# FlipFlops/Latches                : 360
+#      FDC                         : 36
+#      FDCE                        : 300
+#      FDPE                        : 24
 # Clock Buffers                    : 1
 #      BUFGP                       : 1
-# IO Buffers                       : 98
-#      IBUF                        : 40
-#      OBUF                        : 58
+# IO Buffers                       : 77
+#      IBUF                        : 41
+#      OBUF                        : 36
 
 Device utilization summary:
 ---------------------------
@@ -382,20 +482,20 @@ Selected Device : 6slx16ftg256-2
 
 
 Slice Logic Utilization: 
- Number of Slice Registers:             286  out of  18224     1%  
- Number of Slice LUTs:                  295  out of   9112     3%  
-    Number used as Logic:               295  out of   9112     3%  
+ Number of Slice Registers:             360  out of  18224     1%  
+ Number of Slice LUTs:                  429  out of   9112     4%  
+    Number used as Logic:               429  out of   9112     4%  
 
 Slice Logic Distribution: 
- Number of LUT Flip Flop pairs used:    487
-   Number with an unused Flip Flop:     201  out of    487    41%  
-   Number with an unused LUT:           192  out of    487    39%  
-   Number of fully used LUT-FF pairs:    94  out of    487    19%  
-   Number of unique control sets:        10
+ Number of LUT Flip Flop pairs used:    516
+   Number with an unused Flip Flop:     156  out of    516    30%  
+   Number with an unused LUT:            87  out of    516    16%  
+   Number of fully used LUT-FF pairs:   273  out of    516    52%  
+   Number of unique control sets:        18
 
 IO Utilization: 
- Number of IOs:                         101
- Number of bonded IOBs:                  99  out of    186    53%  
+ Number of IOs:                          80
+ Number of bonded IOBs:                  78  out of    186    41%  
 
 Specific Feature Utilization:
  Number of BUFG/BUFGCTRLs:                1  out of     16     6%  
@@ -421,7 +521,7 @@ Clock Information:
 -----------------------------------+------------------------+-------+
 Clock Signal                       | Clock buffer(FF name)  | Load  |
 -----------------------------------+------------------------+-------+
-clk                                | BUFGP                  | 286   |
+clk                                | BUFGP                  | 360   |
 -----------------------------------+------------------------+-------+
 
 Asynchronous Control Signals Information:
@@ -432,10 +532,10 @@ Timing Summary:
 ---------------
 Speed Grade: -2
 
-   Minimum period: 6.455ns (Maximum Frequency: 154.919MHz)
-   Minimum input arrival time before clock: 6.398ns
-   Maximum output required time after clock: 8.817ns
-   Maximum combinational path delay: 10.142ns
+   Minimum period: 5.412ns (Maximum Frequency: 184.775MHz)
+   Minimum input arrival time before clock: 8.114ns
+   Maximum output required time after clock: 8.297ns
+   Maximum combinational path delay: 12.038ns
 
 Timing Details:
 ---------------
@@ -443,94 +543,93 @@ All values displayed in nanoseconds (ns)
 
 =========================================================================
 Timing constraint: Default period analysis for Clock 'clk'
-  Clock period: 6.455ns (frequency: 154.919MHz)
-  Total number of paths / destination ports: 5417 / 254
+  Clock period: 5.412ns (frequency: 184.775MHz)
+  Total number of paths / destination ports: 3792 / 154
 -------------------------------------------------------------------------
-Delay:               6.455ns (Levels of Logic = 4)
-  Source:            s_cnt_4 (FF)
-  Destination:       s_cnt_0 (FF)
+Delay:               5.412ns (Levels of Logic = 3)
+  Source:            gen_break_cells[0].u_break/s_flt_cnt_4 (FF)
+  Destination:       gen_break_cells[0].u_break/s_flt_cnt_7 (FF)
   Source Clock:      clk rising
   Destination Clock: clk rising
 
-  Data Path: s_cnt_4 to s_cnt_0
+  Data Path: gen_break_cells[0].u_break/s_flt_cnt_4 to gen_break_cells[0].u_break/s_flt_cnt_7
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     FDCE:C->Q            19   0.525   1.716  s_cnt_4 (s_cnt_4)
-     LUT6:I0->O            2   0.254   0.834  dir_GND_6_o_AND_42_o3 (dir_GND_6_o_AND_42_o3)
-     LUT4:I2->O           16   0.250   1.182  dir_GND_6_o_AND_42_o4 (dir_GND_6_o_AND_42_o)
-     LUT6:I5->O            1   0.254   1.112  Mmux_s_cnt[15]_s_cnt[15]_mux_57_OUT161 (s_cnt[15]_s_cnt[15]_mux_57_OUT<9>)
-     LUT6:I1->O            1   0.254   0.000  s_cnt_9_dpot (s_cnt_9_dpot)
-     FDCE:D                    0.074          s_cnt_9
+     FDCE:C->Q             3   0.525   1.042  gen_break_cells[0].u_break/s_flt_cnt_4 (gen_break_cells[0].u_break/s_flt_cnt_4)
+     LUT4:I0->O            1   0.254   1.112  gen_break_cells[0].u_break/flt_thresh[7]_s_flt_cnt[7]_LessThan_2_o1_SW0 (N13)
+     LUT5:I0->O            2   0.254   0.726  gen_break_cells[0].u_break/flt_thresh[7]_s_flt_cnt[7]_LessThan_2_o21 (gen_break_cells[0].u_break/flt_thresh[7]_s_flt_cnt[7]_LessThan_2_o)
+     LUT4:I3->O            8   0.254   0.943  gen_break_cells[0].u_break/_n0040_inv1 (gen_break_cells[0].u_break/_n0040_inv)
+     FDCE:CE                   0.302          gen_break_cells[0].u_break/s_flt_cnt_0
     ----------------------------------------
-    Total                      6.455ns (1.611ns logic, 4.844ns route)
-                                       (25.0% logic, 75.0% route)
+    Total                      5.412ns (1.589ns logic, 3.823ns route)
+                                       (29.4% logic, 70.6% route)
 
 =========================================================================
 Timing constraint: Default OFFSET IN BEFORE for Clock 'clk'
-  Total number of paths / destination ports: 1446 / 575
+  Total number of paths / destination ports: 2777 / 891
 -------------------------------------------------------------------------
-Offset:              6.398ns (Levels of Logic = 3)
-  Source:            addr<4> (PAD)
-  Destination:       s_psc_wr_reg_0 (FF)
+Offset:              8.114ns (Levels of Logic = 3)
+  Source:            addr<3> (PAD)
+  Destination:       s_pwmout_inv_reg_0 (FF)
   Destination Clock: clk rising
 
-  Data Path: addr<4> to s_psc_wr_reg_0
+  Data Path: addr<3> to s_pwmout_inv_reg_0
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     IBUF:I->O             5   1.328   1.069  addr_4_IBUF (addr_4_IBUF)
-     LUT3:I0->O           19   0.235   1.691  _n0291_inv11 (_n0291_inv1)
-     LUT5:I0->O           32   0.254   1.519  _n0295_inv1 (_n0295_inv)
-     FDCE:CE                   0.302          s_psc_wr_reg_0
+     IBUF:I->O           168   1.328   2.837  addr_3_IBUF (addr_3_IBUF)
+     LUT6:I0->O           38   0.254   1.620  _n0529<7>1 (_n0529)
+     LUT2:I1->O           32   0.254   1.519  _n0829_inv1 (_n0829_inv)
+     FDCE:CE                   0.302          s_pwmout_inv_reg_0
     ----------------------------------------
-    Total                      6.398ns (2.119ns logic, 4.279ns route)
-                                       (33.1% logic, 66.9% route)
+    Total                      8.114ns (2.138ns logic, 5.976ns route)
+                                       (26.3% logic, 73.7% route)
 
 =========================================================================
 Timing constraint: Default OFFSET OUT AFTER for Clock 'clk'
-  Total number of paths / destination ports: 124 / 58
+  Total number of paths / destination ports: 277 / 36
 -------------------------------------------------------------------------
-Offset:              8.817ns (Levels of Logic = 5)
-  Source:            s_ctrl1_reg_0 (FF)
-  Destination:       rd_data<0> (PAD)
+Offset:              8.297ns (Levels of Logic = 5)
+  Source:            s_top_active_7 (FF)
+  Destination:       rd_data<7> (PAD)
   Source Clock:      clk rising
 
-  Data Path: s_ctrl1_reg_0 to rd_data<0>
+  Data Path: s_top_active_7 to rd_data<7>
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     FDC:C->Q             39   0.525   1.637  s_ctrl1_reg_0 (s_ctrl1_reg_0)
-     LUT6:I5->O            1   0.254   0.682  _n0480<0>1 (_n0480<0>)
-     LUT5:I4->O            1   0.254   0.682  _n0480<0>2 (_n0480<0>1)
-     LUT6:I5->O            1   0.254   0.682  _n0480<0>3 (_n0480<0>2)
-     LUT3:I2->O            1   0.254   0.681  _n0480<0>4 (rd_data_0_OBUF)
-     OBUF:I->O                 2.912          rd_data_0_OBUF (rd_data<0>)
+     FDPE:C->Q             5   0.525   0.841  s_top_active_7 (s_top_active_7)
+     LUT5:I4->O            1   0.254   0.682  Mmux_rd_data712 (Mmux_rd_data711)
+     LUT5:I4->O            1   0.254   0.682  Mmux_rd_data713 (Mmux_rd_data712)
+     LUT6:I5->O            1   0.254   0.958  Mmux_rd_data716_SW0 (N41)
+     LUT6:I2->O            1   0.254   0.681  Mmux_rd_data716 (rd_data_7_OBUF)
+     OBUF:I->O                 2.912          rd_data_7_OBUF (rd_data<7>)
     ----------------------------------------
-    Total                      8.817ns (4.453ns logic, 4.364ns route)
-                                       (50.5% logic, 49.5% route)
+    Total                      8.297ns (4.453ns logic, 3.844ns route)
+                                       (53.7% logic, 46.3% route)
 
 =========================================================================
 Timing constraint: Default path analysis
-  Total number of paths / destination ports: 323 / 32
+  Total number of paths / destination ports: 1457 / 32
 -------------------------------------------------------------------------
-Delay:               10.142ns (Levels of Logic = 6)
+Delay:               12.038ns (Levels of Logic = 6)
   Source:            addr<2> (PAD)
-  Destination:       rd_data<0> (PAD)
+  Destination:       rd_data<7> (PAD)
 
-  Data Path: addr<2> to rd_data<0>
+  Data Path: addr<2> to rd_data<7>
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     IBUF:I->O            43   1.328   2.159  addr_2_IBUF (addr_2_IBUF)
-     LUT6:I0->O            1   0.254   0.682  _n0480<0>1 (_n0480<0>)
-     LUT5:I4->O            1   0.254   0.682  _n0480<0>2 (_n0480<0>1)
-     LUT6:I5->O            1   0.254   0.682  _n0480<0>3 (_n0480<0>2)
-     LUT3:I2->O            1   0.254   0.681  _n0480<0>4 (rd_data_0_OBUF)
-     OBUF:I->O                 2.912          rd_data_0_OBUF (rd_data<0>)
+     IBUF:I->O           171   1.328   2.815  addr_2_IBUF (addr_2_IBUF)
+     LUT6:I1->O           27   0.254   1.664  _n0520<7>1 (_n0520)
+     LUT5:I2->O            1   0.235   0.682  Mmux_rd_data293 (Mmux_rd_data292)
+     LUT6:I5->O            1   0.254   0.958  Mmux_rd_data296_SW0 (N29)
+     LUT6:I2->O            1   0.254   0.681  Mmux_rd_data296 (rd_data_1_OBUF)
+     OBUF:I->O                 2.912          rd_data_1_OBUF (rd_data<1>)
     ----------------------------------------
-    Total                     10.142ns (5.256ns logic, 4.886ns route)
-                                       (51.8% logic, 48.2% route)
+    Total                     12.038ns (5.237ns logic, 6.801ns route)
+                                       (43.5% logic, 56.5% route)
 
 =========================================================================
 
@@ -542,20 +641,20 @@ Clock to Setup on destination clock clk
                | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
 Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
 ---------------+---------+---------+---------+---------+
-clk            |    6.455|         |         |         |
+clk            |    5.412|         |         |         |
 ---------------+---------+---------+---------+---------+
 
 =========================================================================
 
 
 Total REAL time to Xst completion: 13.00 secs
-Total CPU time to Xst completion: 12.92 secs
+Total CPU time to Xst completion: 12.73 secs
  
 --> 
 
-Total memory usage is 263500 kilobytes
+Total memory usage is 265932 kilobytes
 
 Number of errors   :    0 (   0 filtered)
-Number of warnings :   96 (   0 filtered)
+Number of warnings :   99 (   0 filtered)
 Number of infos    :    0 (   0 filtered)
 

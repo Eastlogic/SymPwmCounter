@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="D:/ARCHIVE/XilinxISE_14_7/SymPwmCounter/tb_BreakFilter_simple_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="numeric_std" />
+            <top_module name="std_logic_1164" />
+            <top_module name="tb_breakfilter_simple" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="19" />
+   <wvobject fp_name="/tb_breakfilter_simple/clk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/res" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">res</obj_property>
+      <obj_property name="ObjectShortName">res</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/flt_clk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">flt_clk</obj_property>
+      <obj_property name="ObjectShortName">flt_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/breakin" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">breakin</obj_property>
+      <obj_property name="ObjectShortName">breakin</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ffa500</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/uut/s_sync_1" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">s_sync_1</obj_property>
+      <obj_property name="ObjectShortName">s_sync_1</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#c0c0c0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/uut/s_sync_2" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">s_sync_2</obj_property>
+      <obj_property name="ObjectShortName">s_sync_2</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#c0c0c0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/uut/s_flt_cnt" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">s_flt_cnt[7:0]</obj_property>
+      <obj_property name="ObjectShortName">s_flt_cnt[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/uut/s_flt_trip" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">s_flt_trip</obj_property>
+      <obj_property name="ObjectShortName">s_flt_trip</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ffffff</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/uut/s_latch" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">s_latch</obj_property>
+      <obj_property name="ObjectShortName">s_latch</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/flt_thresh" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">flt_thresh[7:0]</obj_property>
+      <obj_property name="ObjectShortName">flt_thresh[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/brk_en" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">brk_en</obj_property>
+      <obj_property name="ObjectShortName">brk_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/brk_clr" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">brk_clr</obj_property>
+      <obj_property name="ObjectShortName">brk_clr</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff00ff</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/brk_stat" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">brk_stat</obj_property>
+      <obj_property name="ObjectShortName">brk_stat</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#0000ff</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/pwm_in_h" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">pwm_in_h</obj_property>
+      <obj_property name="ObjectShortName">pwm_in_h</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/pwm_in_l" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">pwm_in_l</obj_property>
+      <obj_property name="ObjectShortName">pwm_in_l</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/brk_safe_h" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">brk_safe_h</obj_property>
+      <obj_property name="ObjectShortName">brk_safe_h</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/pwm_out_h" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">pwm_out_h</obj_property>
+      <obj_property name="ObjectShortName">pwm_out_h</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/brk_safe_l" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">brk_safe_l</obj_property>
+      <obj_property name="ObjectShortName">brk_safe_l</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_breakfilter_simple/pwm_out_l" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">pwm_out_l</obj_property>
+      <obj_property name="ObjectShortName">pwm_out_l</obj_property>
+   </wvobject>
+</wave_config>
